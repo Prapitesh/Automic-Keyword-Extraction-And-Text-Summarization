@@ -5,6 +5,7 @@ from newspaper import Article
 # for removing square brackets
 import re
 
+
 # Gensim summarizer
 from gensim.summarization.summarizer import summarize
 
